@@ -1,0 +1,20 @@
+/* shared by fa/ and en/; system fonts only, Google Fonts is unreliable from Iran */
+@font-face { font-family: "Instrument Serif"; font-style: italic; src: url(fonts/instrument-serif-italic.woff2) format("woff2"); font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; padding: 24px 16px 64px; background: #07070a; color: #f4f4f5; line-height: 1.9;
+       font-family: "Segoe UI", system-ui, -apple-system, Tahoma, sans-serif; }
+header, main { max-width: 620px; margin-inline: auto; }
+header { display: flex; justify-content: space-between; align-items: center; }
+a { color: #7dd3c7; text-underline-offset: 4px; }
+a:hover, a:focus-visible { color: #fff; }
+.brand { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 2rem; color: #f4f4f5; text-decoration: none; }
+h1 { margin-top: 64px; font-weight: 300; font-size: clamp(2.2rem, 9vw, 3.5rem); line-height: 1.2; text-align: start; }
+[dir="rtl"] h1 { text-align: right; }
+.lead { margin-top: 12px; color: #a1a1aa; }
+h2 { margin: 48px 0 14px; font-size: 1rem; font-weight: 600; color: #c4b5fd; }
+.card { display: block; padding: 18px 20px; border: 1px solid rgba(255,255,255,.16); border-radius: 14px;
+        background: rgba(255,255,255,.03); color: #f4f4f5; text-decoration: none; }
+.card:hover, .card:focus-visible { border-color: #7dd3c7; }
+.card strong { display: block; font-size: 1.15rem; }
+.card span { color: #a1a1aa; font-size: .9rem; }
+ul { list-style: none; padding: 0; display: flex; gap: 24px; }
